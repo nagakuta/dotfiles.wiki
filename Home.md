@@ -35,3 +35,23 @@ $ chezmoi git -- commit -m "MESSAGE"
 ```console
 $ chezmoi git push
 ```
+
+# How to maintain
+To maintain dotfiles, follow these steps.
+
+1. Open a subshell in the source directory.
+```console
+$ chezmoi cd
+```
+
+2. Edit files.
+
+3. Commit changes.
+```console
+$ git commit -m "MESSAGE"
+```
+
+4. Push changes to remote repository.
+```console
+$ git push
+```
