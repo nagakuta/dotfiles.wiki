@@ -17,3 +17,21 @@ $ chezmoi init https://github.com/nagakuta/dotfiles.git
 ```console
 $ chezmoi apply --init
 ```
+
+# How to add files
+To Add files, follow these steps.
+
+1. Add files.
+```console
+$ chezmoi add <file_path>
+```
+
+2. Commit changes.
+```console
+$ chezmoi git -- commit -m "MESSAGE"
+```
+
+3. Push changes to remote repository.
+```console
+$ chezmoi git push
+```
